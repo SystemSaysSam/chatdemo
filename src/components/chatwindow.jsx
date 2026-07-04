@@ -186,5 +186,3 @@ export function ChatWindow({ roomCode }) {
     </div>
   );
 }
-
-export default ChatWindow;

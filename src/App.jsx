@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Routes, Route, Navigate, useNavigate } from "react-router-dom";
-import RoomEntry from "./components/RoomEntry";
-import ChatWindow from "./components/ChatWindow";
+import {RoomEntry} from "./components/roomentry";
+import {ChatWindow} from "./components/chatwindow";
 
 function AppContent() {
   const [activeRoomCode, setActiveRoomCode] = useState("");

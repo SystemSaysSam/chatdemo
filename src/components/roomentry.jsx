@@ -142,5 +142,3 @@ export function RoomEntry({ onRoomReady }) {
     </div>
   );
 }
-
-export default RoomEntry;
